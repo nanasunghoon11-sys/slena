@@ -1,0 +1,6 @@
+{
+  "name": "Selene Closet",
+  "description": "Kurasi barang preloved wanita pilihan — fashion, tas, sepatu, aksesori, dan kecantikan. Give Pre-loved Treasures a Second Glow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
